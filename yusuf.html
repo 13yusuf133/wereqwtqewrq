@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yusuf Alper - Bilişim Kartı (Modern)</title>
+    <style>
+        /* Genel Arka Plan ve Düzen */
+        body {
+            font-family: 'Poppins', sans-serif; /* Daha modern bir font varsayımı */
+            background-color: #eef1f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* Ana Kart Stili */
+        .profile-card {
+            background-color: white;
+            border-radius: 12px;
+            /* Daha belirgin, derinlik hissi veren gölge */
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15); 
+            padding: 40px;
+            width: 320px;
+            text-align: center;
+            overflow: hidden; /* Çocuk öğelerin taşmasını önler */
+            position: relative; /* Başlık bandı için */
+        }
+        
+        /* Başlık Bandı (Gradient) */
+        .card-header-band {
+            height: 80px;
+            /* Bilişim temasına uygun mavi-mor gradient */
+            background: linear-gradient(135deg, #007bff 0%, #6f42c1 100%); 
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+            z-index: 0;
+        }
+
+        /* Fotoğraf Stili */
+        .profile-card img {
+            width: 120px; /* Biraz büyütüldü */
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            /* Gradient çerçeve */
+            border: 5px solid white; 
+            box-shadow: 0 0 0 3px #6f42c1; /* İkinci bir dış çerçeve */
+            margin-bottom: 20px;
+            position: relative; /* Başlık bandının üzerinde olması için */
+            z-index: 1;
+            margin-top: 15px; /* Başlık bandının altına kaydırıldı */
+        }
+
+        /* İsim ve Unvan Stili */
+        .profile-card h1 {
+            color: #343a40; /* Koyu Gri */
+            margin-bottom: 0;
+            font-size: 2em;
+            font-weight: 600;
+        }
+        .profile-card h2 {
+            color: #6f42c1; /* Mor */
+            font-size: 1.1em;
+            font-weight: 400;
+            margin-top: 5px;
+            margin-bottom: 25px;
+        }
+
+        /* Detay Listesi Stili */
+        .details-list {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+        }
+        .details-list li {
+            padding: 12px 0;
+            border-bottom: 1px solid #e9ecef; /* Daha ince ayırıcı */
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .details-list li strong {
+            color: #495057; /* Koyu metin */
+            font-weight: 600;
+        }
+        .details-list li span {
+            color: #212529; /* Değerler için daha koyu renk */
+        }
+        /* Okul Numarası için Güvenlik Uyarısı Rengi */
+        .details-list li .security-warning {
+            color: #dc3545; /* Kırmızı */
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <div class="card-header-band"></div>
+
+        <img src="Yusuf.jpg" alt="Yusuf Alper Vesikalık Fotoğrafı">
+
+        <h1>YUSUF ALPER</h1>
+        <h2>Bilişim Teknolojileri Uzman Adayı</h2>
+
+        <ul class="details-list">
+            <li>
+                <strong>Okul:</strong>
+                <span>Atatürk MTAL</span>
+            </li>
+            <li>
+                <strong>Sınıf:</strong>
+                <span>11/G (Bilişim Bölümü)</span>
+            </li>
+            <li>
+                <strong>Öğrenci No:</strong>
+                <span class="security-warning">2424</span> 
+            </li>
+            <li>
+                <strong>E-posta:</strong>
+                <span style="color: #007bff;">alperyusuf4566@gmail.com</span>
+            </li>
+            <li>
+                <strong>Uzmanlık Alanı:</strong>
+                <span>Yazılım Geliştirme</span>
+            </li>
+        </ul>
+    </div>
+
+</body>
+</html>
